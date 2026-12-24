@@ -1,0 +1,16 @@
+﻿codigo,nome,distancia_base
+BASE,Estacao de Carregamento,0
+LAB,Laboratorio de Robotica,12
+ARM,Armazem,25
+SALA1,Sala 1,18
+SALA2,Sala 2,22
+SALA3,Sala 3,28
+CORR1,Corredor Principal,8
+CORR2,Corredor Norte,16
+REC,Rececao,10
+OFIC,Oficina,20
+SERV,Sala de Servidores,30
+AUD,Auditorio,35
+BIB,Biblioteca,27
+CAF,Cafetaria,24
+EXT,Zona Exterior,40

@@ -1,0 +1,25 @@
+﻿id,modelo,bateria,localizacao,estado
+R001,LIMO,86,LAB,disponivel
+R002,LIMO,58,ARM,ocupado
+R003,TurtleBot3,22,SALA1,disponivel
+R004,Pioneer 3-DX,14,BASE,carregamento
+R005,Jackal UGV,91,EXT,disponivel
+R006,LIMO,67,CORR1,disponivel
+R007,TurtleBot3,44,REC,ocupado
+R008,Pioneer 3-DX,73,OFIC,disponivel
+R009,LIMO,31,SALA2,disponivel
+R010,Jackal UGV,79,EXT,indisponivel
+R011,TurtleBot3,62,BIB,disponivel
+R012,LIMO,49,CAF,ocupado
+R013,Pioneer 3-DX,95,BASE,disponivel
+R014,TurtleBot3,27,SALA3,disponivel
+R015,LIMO,38,CORR2,disponivel
+R016,Jackal UGV,83,EXT,disponivel
+R017,Pioneer 3-DX,19,BASE,carregamento
+R018,LIMO,76,AUD,disponivel
+R019,TurtleBot3,54,SERV,ocupado
+R020,LIMO,88,LAB,disponivel
+R021,Pioneer 3-DX,46,ARM,disponivel
+R022,TurtleBot3,33,REC,disponivel
+R023,LIMO,69,BIB,disponivel
+R024,Jackal UGV,57,EXT,indisponivel

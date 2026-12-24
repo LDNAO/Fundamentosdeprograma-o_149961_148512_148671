@@ -1,0 +1,73 @@
+﻿id,descricao,origem,destino,prioridade,estado,robo_atribuido
+T001,Transportar material,SALA1,OFIC,alta,pendente,
+T002,Entregar equipamento,CORR1,LAB,media,pendente,
+T003,Recolher componentes,OFIC,REC,baixa,pendente,
+T004,Ronda de inspecao,BIB,BASE,alta,atribuida,R002
+T005,Levar documentacao,BASE,CORR2,media,em_execucao,R007
+T006,Transportar ferramentas,SALA1,EXT,baixa,concluida,R007
+T007,Entregar amostras,CORR1,CORR2,alta,cancelada,
+T008,Recolher encomenda,OFIC,CAF,media,pendente,
+T009,Verificar corredor,BIB,SALA3,baixa,pendente,
+T010,Transportar sensores,BASE,BIB,alta,pendente,
+T011,Entregar bateria,SALA1,SALA2,media,em_execucao,R007
+T012,Recolher equipamento,CORR1,AUD,baixa,em_execucao,R002
+T013,Transportar material,OFIC,SALA1,alta,concluida,R018
+T014,Entregar equipamento,BIB,SERV,media,cancelada,
+T015,Recolher componentes,BASE,ARM,baixa,pendente,
+T016,Ronda de inspecao,SALA1,OFIC,alta,pendente,
+T017,Levar documentacao,CORR1,LAB,media,pendente,
+T018,Transportar ferramentas,OFIC,REC,baixa,atribuida,R012
+T019,Entregar amostras,BIB,BASE,alta,em_execucao,R012
+T020,Recolher encomenda,BASE,CORR2,media,concluida,R005
+T021,Verificar corredor,SALA1,EXT,baixa,cancelada,
+T022,Transportar sensores,CORR1,CORR2,alta,pendente,
+T023,Entregar bateria,OFIC,CAF,media,pendente,
+T024,Recolher equipamento,BIB,SALA3,baixa,pendente,
+T025,Transportar material,BASE,BIB,alta,em_execucao,R019
+T026,Entregar equipamento,SALA1,SALA2,media,em_execucao,R002
+T027,Recolher componentes,CORR1,AUD,baixa,concluida,R016
+T028,Ronda de inspecao,OFIC,SALA1,alta,cancelada,
+T029,Levar documentacao,BIB,SERV,media,pendente,
+T030,Transportar ferramentas,BASE,ARM,baixa,pendente,
+T031,Entregar amostras,SALA1,OFIC,alta,pendente,
+T032,Recolher encomenda,CORR1,LAB,media,atribuida,R012
+T033,Verificar corredor,OFIC,REC,baixa,em_execucao,R019
+T034,Transportar sensores,BIB,BASE,alta,concluida,R003
+T035,Entregar bateria,BASE,CORR2,media,cancelada,
+T036,Recolher equipamento,SALA1,EXT,baixa,pendente,
+T037,Transportar material,CORR1,CORR2,alta,pendente,
+T038,Entregar equipamento,OFIC,CAF,media,pendente,
+T039,Recolher componentes,BIB,SALA3,baixa,atribuida,R007
+T040,Ronda de inspecao,BASE,BIB,alta,em_execucao,R007
+T041,Levar documentacao,SALA1,SALA2,media,concluida,R014
+T042,Transportar ferramentas,CORR1,AUD,baixa,cancelada,
+T043,Entregar amostras,OFIC,SALA1,alta,pendente,
+T044,Recolher encomenda,BIB,SERV,media,pendente,
+T045,Verificar corredor,BASE,ARM,baixa,pendente,
+T046,Transportar sensores,SALA1,OFIC,alta,atribuida,R019
+T047,Entregar bateria,CORR1,LAB,media,em_execucao,R019
+T048,Recolher equipamento,OFIC,REC,baixa,concluida,R001
+T049,Transportar material,BIB,BASE,alta,cancelada,
+T050,Entregar equipamento,BASE,CORR2,media,pendente,
+T051,Recolher componentes,SALA1,EXT,baixa,pendente,
+T052,Ronda de inspecao,CORR1,CORR2,alta,pendente,
+T053,Levar documentacao,OFIC,CAF,media,atribuida,R007
+T054,Transportar ferramentas,BIB,SALA3,baixa,em_execucao,R012
+T055,Entregar amostras,BASE,BIB,alta,concluida,R012
+T056,Recolher encomenda,SALA1,SALA2,media,cancelada,
+T057,Verificar corredor,CORR1,AUD,baixa,pendente,
+T058,Transportar sensores,OFIC,SALA1,alta,pendente,
+T059,Entregar bateria,BIB,SERV,media,pendente,
+T060,Recolher equipamento,BASE,ARM,baixa,atribuida,R002
+T061,Transportar material,SALA1,OFIC,alta,em_execucao,R002
+T062,Entregar equipamento,CORR1,LAB,media,concluida,R023
+T063,Recolher componentes,OFIC,REC,baixa,cancelada,
+T064,Ronda de inspecao,BIB,BASE,alta,pendente,
+T065,Levar documentacao,BASE,CORR2,media,pendente,
+T066,Transportar ferramentas,SALA1,EXT,baixa,pendente,
+T067,Entregar amostras,CORR1,CORR2,alta,atribuida,R012
+T068,Recolher encomenda,OFIC,CAF,media,em_execucao,R012
+T069,Verificar corredor,BIB,SALA3,baixa,concluida,R010
+T070,Transportar sensores,BASE,BIB,alta,cancelada,
+T071,Entregar bateria,SALA1,SALA2,media,pendente,
+T072,Recolher equipamento,CORR1,AUD,baixa,pendente,
